@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 # xxsx Minecraft Mod Development Toolkit
 
 A public, reusable toolkit for multi-version Minecraft mod development, asset validation, Blockbench model review, and release checks. License: `AGPL-3.0-only`.
@@ -81,3 +83,10 @@ The trim mask must stay near-neutral gray and cover only local accents; otherwis
 
 The toolkit includes localized/adapted copies and utilities. Consult each skill's `LICENSE` and upstream project terms when redistributing components independently. No API keys, tokens, cookies, browser profiles, or other credentials belong in this repository.
 
+## Governance & Compliance
+
+- [NOTICE.md](./NOTICE.md) — Original authorship, public references & non-affiliation notice
+- [CONTRIBUTING.md](./CONTRIBUTING.md) — Contribution & bilingual documentation guidelines
+- [SECURITY.md](./SECURITY.md) — Security policy & issue reporting
+- [CHANGELOG.md](./CHANGELOG.md) — Version history
+- [LICENSE](./LICENSE) — GNU AGPLv3
